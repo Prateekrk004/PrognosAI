@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Models (large files)
+models/*.h5
+
+# Scalers
+scalers/*.pkl
+scalers/*.joblib
+
+# Results
+results/
+
+# OS
+.DS_Store
+Thumbs.db
